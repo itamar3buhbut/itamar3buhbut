@@ -27,6 +27,15 @@ These are the technologies in my projects. I build with them by vibe coding with
 
 ![Tools](https://skillicons.dev/icons?i=swift,supabase,vercel,git,github,linux&perline=6)
 
+**Dev tools I use**
+
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![UTM](https://img.shields.io/badge/UTM-4B5563?style=for-the-badge&logo=qemu&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 </div>
 
 ## 📚 What I'm learning
@@ -39,6 +48,17 @@ These are the technologies in my projects. I build with them by vibe coding with
 
 - **C#**: fundamentals and building small projects
 - **Python**: just getting started
+- **Networking and cybersecurity**: practicing in a home lab and on Hack The Box
+
+<div align="center">
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+
+</div>
 
 ## 🏅 Certifications
 
