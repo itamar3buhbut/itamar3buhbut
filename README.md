@@ -1,23 +1,25 @@
 <!-- Draft profile README for github.com/itamar3buhbut/itamar3buhbut. Not pushed anywhere yet. -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Itamar%20Buhbut&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Security%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Itamar Buhbut banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Itamar%20Buhbut&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Assisted%20Full-Stack%20Builder%20%7C%20Security%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Itamar Buhbut banner" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3AB0FF&center=true&vCenter=true&width=560&lines=Building+web+%26+desktop+apps;Learning+C%23+and+Python;Practicing+cybersecurity+on+Hack+The+Box;Always+shipping+something+new)](https://github.com/itamar3buhbut)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3AB0FF&center=true&vCenter=true&width=560&lines=Vibe+coding+web+%26+desktop+apps+with+AI;Learning+C%23+and+Python;Practicing+cybersecurity+on+Hack+The+Box;Always+shipping+something+new)](https://github.com/itamar3buhbut)
 
 </div>
 
 ## 👋 Who am I?
 
-- 💻 Full-stack developer who builds things end to end: websites, apps and backends.
-- 🌱 Currently learning **C#** and getting started with **Python**.
+- 💻 Full-stack builder who **vibe codes**: I build websites, apps and backends together with AI, mainly Claude Code.
+- 🌱 Currently learning **C#** and getting started with **Python**, so I can understand and write the code myself.
 - 🔐 Into cybersecurity: I practice on Hack The Box and run a home lab.
 - 🛒 I've built e-commerce stores and web apps for real use cases.
-- 🤖 I build with AI tools every day, including Claude Code.
+- 🏅 Certified in AI fluency and Claude Code through Claude Academy.
 - 📫 Let's connect: [LinkedIn](https://www.linkedin.com/in/%D7%90%D7%99%D7%AA%D7%9E%D7%A8-%D7%91-155080452/)
 
-## 🛠️ What I know
+## 🛠️ What I build with (AI-assisted)
+
+These are the technologies in my projects. I build with them by vibe coding with AI, and I'm learning the fundamentals underneath.
 
 <div align="center">
 
