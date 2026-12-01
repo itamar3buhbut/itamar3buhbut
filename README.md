@@ -60,8 +60,9 @@ _Coming soon: pinned repos below._
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=itamar3buhbut&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itamar3buhbut&layout=compact&theme=tokyonight&hide_border=true)
+![Followers](https://img.shields.io/github/followers/itamar3buhbut?style=for-the-badge&logo=github&color=2c5364)
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fitamar3buhbut&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&color=203a43)
+![Profile views](https://komarev.com/ghpvc/?username=itamar3buhbut&style=for-the-badge&color=0f2027&label=Profile+views)
 
 </div>
 
